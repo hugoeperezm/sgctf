@@ -1,0 +1,11 @@
+# Build files
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# macOS
+.DS_Store
+*.dSYM
+
+# IDE
+.vscode/
